@@ -1,4 +1,4 @@
-# 🦂 Mantis AI
+﻿# 🦂 Mantis AI
 
 > **The next-generation orchestration engine for algorithmic social distribution. Built for the era of agentic intelligence.**
 
@@ -6,7 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg?style=flat-square)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/Framework-FastAPI-005571?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-green?style=flat-square)](https://github.com/langchain-ai/langgraph)
-[![Status: Production Ready](https://img.shields.io/badge/Status-Production--Ready-success?style=flat-square)](https://github.com/m-shamim09/Mantis-AI)
+[![Status: Production Ready](https://img.shields.io/badge/Status-Production--Ready-success?style=flat-square)](https://github.com/taha-codes09/Mantis-AI)
 
 Mantis is an enterprise-grade, multi-agent orchestration engine designed to automate complex marketing lifecycles. Unlike traditional automation tools, Mantis leverages **Stateful GraphQL Topologies** and **Cognitive Agentic Workflows** to manage brand presence with near-zero latency and high-fidelity consistency.
 
@@ -63,7 +63,7 @@ graph TD
 
 ### 1. Clone & Bootstrap
 ```bash
-git clone https://github.com/m-shamim09/Mantis-AI
+git clone https://github.com/taha-codes09/Mantis-AI
 cd Mantis
 ```
 
